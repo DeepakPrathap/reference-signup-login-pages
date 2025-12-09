@@ -1,0 +1,41 @@
+/* Basic reset */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Centering container used by pages */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+/* Reusable button style (works on <button> or <a class="btn">) */
+.btn {
+    background-color: #007bff; /* blue */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #0056b3; /* darker blue */
+    color: #fff;
+}
+
+/* helper when two buttons are shown side-by-side */
+.btn-row {
+    display: flex;
+    gap: 12px;
+}
+
+/* (old attribute-based selectors removed in favor of classes) */
